@@ -1,17 +1,13 @@
-SCHRANKENFEIN 0.8.2 - EINKAUFSFRANK
+SCHRANKENFEIN 1.0 - Online/PWA
 
-ZIP in einen neuen Ordner 0.8.2 entpacken. index.html per Doppelklick oeffnen.
+Alle Dateien und den Ordner images ins Wurzelverzeichnis des GitHub-Pages-Repositories hochladen. Dateinamen NICHT aendern. GitHub Pages muss HTTPS verwenden.
 
-NEU: Einkaufsfrank mit den Bereichen Kaufen und Bestellen, manuellen Artikeln, optionaler Verknuepfung mit Food/Nonfood bei Vorratsfrank, Mengen in 0,5-Schritten, Verschieben, Erledigt und Nicht benoetigt. Verknuepfte Vorratsartikel werden bei Erledigt automatisch aufgefuellt; manuelle Eintraege haben keine Bestandsbuchung. Automatisch vorgemerkte Food/Nonfood-Artikel werden in die Liste uebernommen. Einkaufsfrank hat eine eigene Sammlung verwirrter, freundlicher Sprueche.
+Firebase: Firestore Standard, E-Mail/Passwort-Anmeldung. Sicherheitsregeln: nur authentifizierte UID RR6ZNQSO4XUORmVzzfBxyrfSqQi2. Die Regeln muessen bereits veroeffentlicht sein.
 
-WICHTIG: Die Gewuerzfrank-Liste fuer Hanse & Pepper und Proteinpulver bleibt getrennt. Gesundheitsartikel bleiben ebenfalls getrennt. Automatisch vorgemerkte Artikel erscheinen erst beim Oeffnen von Einkaufsfrank. Ein manuell entfernter Artikel wird nicht sofort neu angelegt, solange er unter dem Mindestbestand bleibt. Erst nach Auffuellen ueber den Mindestbestand und erneutem Unterschreiten wird er wieder vorgemerkt.
+Erster Start: auf beiden Geraeten mit demselben Firebase-Zugang anmelden; Geraetenamen separat eingeben. Bestandsdaten beginnen leer. Bei bestehender lokaler Version bleiben alte Daten im Browser, werden aber nicht in die Cloud importiert.
 
-DATEN: Weiterhin nur lokal im jeweiligen Browser gespeichert. Kein Cloud-Zugang, keine Synchronisierung zwischen Tanja und Rene. Beim Oeffnen ueber andere Dateipfade kann ein anderer lokaler Speicher verwendet werden. Alte Versionen und Bestandsdaten sichern; zunaechst mit Testdaten arbeiten.
+Wichtig: Die App braucht Internet fuer Anmeldung und Bestandsaenderungen. Der Service Worker speichert die Oberflaeche, nicht die Firestore-Daten. Cloud-Schreibfehler werden angezeigt. Bei gleichzeitigen Aenderungen am selben Datensatz kann die letzte Speicherung gewinnen. Fuer echte Alltagsnutzung bitte diesen Fall testen und spaeter transaktionssichere Bestandsbuchungen ergaenzen.
+
+Gefrierfrank: Faecher 1-7, Fach 1 oben; Kategorie Suesses wird nicht gewuerfelt. Beim Wuerfeln wird ein Entnahmevorschlag aus den verfuegbaren Faechern angezeigt und vor Abzug bestaetigt.
 
 Visuals in this file were generated with Microsoft Copilot.
-
-0.8.2: 60+ Sprueche je Frank, Pip als Running Gag; Einkaufsfrank zaehlt ganze Stuecke.
-
-0.8.3: Einkaufsfrank mit Symbolbuttons, Erklaerhinweise bei Einkauf und Vorrat entfernt.
-
-0.9: Schrankenfein erzaehlt 66 wechselnde Dad Jokes, Familien- und Pip-Sprueche auf der Startseite.

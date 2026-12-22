@@ -15,8 +15,7 @@ done:['WIR HABEN ES GESCHAFFT! Was genau? EGAL!','Erledigt! Ich werde einen Fors
 remove:['Weg damit! ... Was war das noch mal?','Nicht benötigt. Ich hatte es ohnehin nur testweise notiert.','Entfernt! Die Liste wird leichter. Mein Kopf auch.','Abgesagt. Der Einkaufswagen atmet auf.'],
 empty:['Alles erledigt! Oder ich habe die Liste verloren. Beides möglich.','Die Liste ist leer. Ist das gut? Ich denke schon!','Keine Artikel! Ich erkläre das Experiment für erfolgreich.','Oh, ein leeres Blatt! Platz für neue Entdeckungen!']};
 function eSay(type='open'){let a=eLines[type]||eLines.open;let i=Math.floor(Math.random()*a.length);if(a.length>1&&i===eLast)i=(i+1)%a.length;eLast=i;return a[i]}
-function eSave(){try{localStorage.setItem(EKEY,JSON.stringify(shopping));localStorage.setItem(ROUTEKEY,JSON.stringify(routes));return true}catch(e){alert('Einkaufsliste konnte nicht gespeichert werden.');return false}}
-function eName(s){return String(s||'').trim().toLocaleLowerCase('de-DE').replace(/\s+/g,' ')}
+function eSave(){return cloudSave('shopping',{shopping,routes});}function eName(s){return String(s||'').trim().toLocaleLowerCase('de-DE').replace(/\s+/g,' ')}
 function eRoute(item){return routes[item.id]||'Kaufen'}
 function eSource(item){return pantry.find(p=>p.id===item.sourceId)}
 function eAutoSync(){
