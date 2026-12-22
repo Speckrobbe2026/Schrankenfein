@@ -11,3 +11,16 @@ Wichtig: Die App braucht Internet fuer Anmeldung und Bestandsaenderungen. Der Se
 Gefrierfrank: Faecher 1-7, Fach 1 oben; Kategorie Suesses wird nicht gewuerfelt. Beim Wuerfeln wird ein Entnahmevorschlag aus den verfuegbaren Faechern angezeigt und vor Abzug bestaetigt.
 
 Visuals in this file were generated with Microsoft Copilot.
+
+
+UPDATE 1.1
+- Gefrierfachmengen erscheinen einzeln und fett mit Einheit St.
+- Veraltete Hinweise zur lokalen Speicherung wurden entfernt.
+- Service-Worker-Cacheversion wurde erhoeht; Online-Anfragen nutzen bevorzugt das Netz.
+- Der bestehende Firebase-Zugang und die Datenbank bleiben unveraendert.
+- Die App braucht fuer synchronisierte Daten eine Internetverbindung.
+- Zur Aktualisierung alle Dateien und images im bestehenden GitHub-Pages-Repository hochladen.
+
+UPDATE 1.2: Gefrierbestand als vertikale Einheit: Gericht, Faecher und darunter rechts die Mengensteuerung. Keine Datenbank- oder Funktionsaenderung.
+
+UPDATE 1.3: Fachchips und Mengensteuerung teilen sich auf breiten Ansichten dieselbe Zeile. Auf schmalen Handys duerfen sie umbrechen.
