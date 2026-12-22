@@ -13,3 +13,10 @@
 
 /* 1.3: Fachchips und Mengensteuerung auf EINER gemeinsamen Zeile */
 .frost-panel .f-row{display:flex;flex-direction:column;align-items:stretch;gap:8px}.frost-panel .f-row .f-entry-head{width:100%}.frost-panel .f-row .f-entry-bottom{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-width:0}.frost-panel .f-row .f-entry-bottom .f-location-list{display:flex;flex:1 1 auto;min-width:0;flex-wrap:wrap;gap:7px;margin:0}.frost-panel .f-row .f-entry-bottom .f-actions{display:flex;flex:0 0 auto;align-self:center;margin:0;gap:7px}.frost-panel .f-row .f-entry-bottom .f-actions button{width:37px;height:38px}@media(max-width:540px){.frost-panel .f-row .f-entry-bottom{flex-wrap:wrap}.frost-panel .f-row .f-entry-bottom .f-actions{margin-left:auto}}
+
+/* Version 1.4: mobile Gefrierfrank controls below location badges, left aligned. */
+@media (max-width: 540px) {
+  .frost-panel .f-row .f-entry-bottom { flex-direction: column; align-items: flex-start; flex-wrap: nowrap; gap: 10px; }
+  .frost-panel .f-row .f-entry-bottom .f-location-list { flex: 0 1 auto; width: 100%; justify-content: flex-start; }
+  .frost-panel .f-row .f-entry-bottom .f-actions { align-self: flex-start; justify-content: flex-start; margin: 0; }
+}
