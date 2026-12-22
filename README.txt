@@ -26,3 +26,5 @@ UPDATE 1.2: Gefrierbestand als vertikale Einheit: Gericht, Faecher und darunter 
 UPDATE 1.3: Fachchips und Mengensteuerung teilen sich auf breiten Ansichten dieselbe Zeile. Auf schmalen Handys duerfen sie umbrechen.
 
 UPDATE 1.4: Auf breiten Bildschirmen bleiben Fachchips und Mengensteuerung nebeneinander. Auf Smartphones (bis 540px) steht die Mengensteuerung unter den Fachangaben und linksbuendig. Nur CSS-Layout, Versionsanzeige und Cachekennung aktualisiert. Firebase-Konfiguration und alle JS-Funktionen unveraendert.
+
+UPDATE 1.4 Feinschliff: Fach-/Stueck-Chips auf Smartphones kompakter, damit sie links neben der Mengensteuerung Platz finden. Bei vielen Faechern umbrechen nur die Chips.
