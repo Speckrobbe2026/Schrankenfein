@@ -1,0 +1,5 @@
+/* Shared, read-only fuzzy search. No changes to stored records. */
+function searchNormalize(value){return String(value??'').toLocaleLowerCase('de-DE').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ß/g,'ss').replace(/[^a-z0-9]+/g,' ').trim();}
+function searchDistance(a,b){if(Math.abs(a.length-b.length)>1)return 2;let prev=Array.from({length:b.length+1},(_,i)=>i);for(let i=1;i<=a.length;i++){let cur=[i];for(let j=1;j<=b.length;j++)cur[j]=Math.min(cur[j-1]+1,prev[j]+1,prev[j-1]+(a[i-1]===b[j-1]?0:1));prev=cur;}return prev[b.length];}
+function searchMatches(query,...fields){let terms=searchNormalize(query).split(/\s+/).filter(Boolean);if(!terms.length)return true;let words=fields.map(searchNormalize).join(' ').split(/\s+/).filter(Boolean);return terms.every(term=>words.some(word=>word.includes(term)||(term.length>=5&&word.length>=4&&(word.startsWith(term.slice(0,4))||searchDistance(term,word)<=1))));}
+function searchBox(id,placeholder){return `<label class="search-label" for="${id}">🔎 Suchen<input id="${id}" type="search" autocomplete="off" placeholder="${placeholder}" aria-label="${placeholder}"></label>`;}
