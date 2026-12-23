@@ -24,3 +24,7 @@
   .frost-panel .f-row .f-entry-bottom .f-actions button { width:31px; height:34px; font-size:1rem; }
   .frost-panel .f-row .f-entry-bottom .f-actions b { min-width:18px; font-size:.85rem; }
 }
+
+.health-alert{background:#fff0c9;border:3px solid #e5a33b;border-radius:16px;padding:14px;margin:14px auto;text-align:left;max-width:600px;overflow-wrap:anywhere}.health-alert strong{display:block;margin-bottom:8px}.health-alert div{padding:5px 0;border-top:1px solid #eacb88}.health-tabs{margin-top:8px}.health-tabs button{flex:1 1 125px}@media(max-width:420px){.health-alert{padding:10px}.health-tabs button{flex:1 1 100px}}
+
+.health-alert.health-alert-blue{background:#dcefff;border-color:#438bd2}.health-alert.health-alert-green{background:#ddf5d9;border-color:#58ac64}.health-alert.health-alert-yellow{background:#fff1bc;border-color:#d6a322}.health-alert.health-alert-red{background:#ffe0e0;border-color:#d94747}.health-persons{display:flex;flex-wrap:wrap;gap:10px;border:2px solid #98cbd4;border-radius:12px;padding:12px}.health-persons legend{font-weight:800}.health-persons label{display:flex;align-items:center;gap:6px;font-weight:650}.health-persons input{width:20px;height:20px}.health-tabs button{flex:1 1 145px}

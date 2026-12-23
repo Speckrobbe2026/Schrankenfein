@@ -1,16 +1,1 @@
-{
-  "name": "Schrankenfein",
-  "short_name": "Schrankenfein",
-  "start_url": "./",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#d8f9ff",
-  "theme_color": "#b4ebef",
-  "icons": [
-    {
-      "src": "images/schrankenfein.png",
-      "sizes": "any",
-      "type": "image/png"
-    }
-  ]
-}
+{"name":"Schrankenfein","short_name":"Schrankenfein","start_url":"./","scope":"./","display":"standalone","background_color":"#d8f9ff","theme_color":"#b4ebef","icons":[{"src":"images/schrankenfein.png","sizes":"1024x1024","type":"image/png","purpose":"any maskable"}]}

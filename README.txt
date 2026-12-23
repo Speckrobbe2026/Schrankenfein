@@ -28,3 +28,11 @@ UPDATE 1.3: Fachchips und Mengensteuerung teilen sich auf breiten Ansichten dies
 UPDATE 1.4: Auf breiten Bildschirmen bleiben Fachchips und Mengensteuerung nebeneinander. Auf Smartphones (bis 540px) steht die Mengensteuerung unter den Fachangaben und linksbuendig. Nur CSS-Layout, Versionsanzeige und Cachekennung aktualisiert. Firebase-Konfiguration und alle JS-Funktionen unveraendert.
 
 UPDATE 1.4 Feinschliff: Fach-/Stueck-Chips auf Smartphones kompakter, damit sie links neben der Mengensteuerung Platz finden. Bei vielen Faechern umbrechen nur die Chips.
+
+UPDATE 1.5: Gesundheit mit Medikamente/Supplemente/Bestellen; dynamische Supplement-Bestellanzeige bei Einkaufsfrank ohne doppelte persistierte Eintraege; 14-Tage-Erinnerung und 60 Papa-Sprueche. Bestehende Gesundheitsartikel ohne healthType bleiben unveraendert und werden nur im Medikamente-Reiter zur manuellen Zuordnung angezeigt, ohne automatische Bestellweiterleitung. Firebase-Konfiguration unveraendert. Fuer GitHub Pages Dateien im ZIP-Wurzelverzeichnis belassen. Test mit echter Firestore-Verbindung auf beiden Geraeten erforderlich.
+
+UPDATE 1.5 Feinschliff: Gesundheitsbereich als eine alphabetische Liste mit Kategorien und Tanja/Rene-Checkboxen (Mehrfachauswahl), daneben nur Medis bestellen. Farbcodierung der Erinnerungsbox: 14-8 blau, 7-4 gruen, 3-0 gelb, ueberfaellig rot. Ein Artikel mit zwei Personen bleibt ein Datensatz und ein Bestand.
+
+UPDATE 1.5 Feinschliff 2: Bei neuen Gesundheitsartikeln kein voreingestelltes Bestellintervall und kein vorausgewaehlter Bestelltermin. Beide Felder muessen beim ersten Erfassen manuell ausgefuellt werden. Bestehende Artikel behalten ihre Werte.
+
+UPDATE 1.5 Feinschliff 3: Gesundheitsartikel ohne sichtbare Bestandsmenge und Plus/Minus, auch kein Mengenfeld im Formular. Bestehende qty-Werte bleiben intern unveraendert. Food und Nonfood unveraendert.
